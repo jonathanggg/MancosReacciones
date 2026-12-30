@@ -5,6 +5,7 @@ reacciones para los bots de whatsapp
 
 - `<reaccion>/`: los videos de esa reacción.
 - `reacciones.json`: la lista completa, con el archivo, el anime (cuando se conoce) y el enlace de origen.
+- `lista.json`: la misma lista, solo con los nombres; es la que lee el bot. Si agregas videos, ponlos aquí también.
 
 Enlace directo a un video:
 
