@@ -1,16 +1,16 @@
 # MancosReacciones
 reacciones para los bots de whatsapp
 
-1786 videos MP4 de anime en 95 carpetas, una por tipo de reacción.
+1786 videos MP4 de anime en 95 carpetas dentro de `sfw/`, una por tipo de reacción.
 
-- `<reaccion>/`: los videos de esa reacción.
+- `sfw/<reaccion>/`: los videos de esa reacción.
 - `reacciones.json`: la lista completa, con el archivo, el anime (cuando se conoce) y el enlace de origen.
-- `lista.json`: la misma lista, solo con los nombres; es la que lee el bot. Si agregas videos, ponlos aquí también.
+- `sfw/lista.json`: la misma lista, solo con los nombres; es la que lee el bot. Si agregas videos, ponlos aquí también.
 
 Enlace directo a un video:
 
 ```
-https://raw.githubusercontent.com/jonathanggg/MancosReacciones/main/<reaccion>/<archivo>.mp4
+https://raw.githubusercontent.com/jonathanggg/MancosReacciones/main/sfw/<reaccion>/<archivo>.mp4
 ```
 
 Fuentes: [nekos.best](https://nekos.best) y Alyacore. Las escenas pertenecen a sus respectivos autores y estudios.
